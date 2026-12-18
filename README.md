@@ -1,4 +1,4 @@
-## Hi there 👋
+lost interest in twst for a little bit but im kinda back now, i only care about the reveals of rsa nala and megara atm though 
 
 <!--
 **KlNGSROAR/KlNGSROAR** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
