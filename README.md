@@ -13,6 +13,7 @@ $\small \color{#76512C}{\text{jp id:WLFJJ3Qr}}$
     <summary> kins:
     </summary>
     leona,ruggie,idia,cater
+    <details>
     <summary> fav characters:
     </summary>
     rook,honest fellow,floyd,jade,sebek,jamil,minhaj
