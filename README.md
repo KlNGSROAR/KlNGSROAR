@@ -7,17 +7,17 @@ $\small \color{#76512C}{\text{jp id:WLFJJ3Qr}}$
 [@PonyTown-collective](https://github.com/PonyTown-collective)
   ![image](https://files.catbox.moe/x8pe9w.png)
 <details>
-    <summary> comfort characters:</summary>
+    <summary> ⋆🐾°𓃬comfort characters:</summary>
     leona,ruggie,rook,jamil,idia,floyd
   </div>
   
   <details>
-    <summary> kins:
+    <summary> ⋆🐾°kins:
     </summary>
     leona,ruggie,idia,cater
     <details>
       </div>
-    <summary> fav characters:
+    <summary> fav 𓃬characters:
     </summary>
     rook,honest fellow,floyd,jade,sebek,jamil,minhaj
 Ruggie,vil,epel,leona,cater,kalim,trey
