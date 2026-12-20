@@ -9,11 +9,13 @@ $\small \color{#76512C}{\text{jp id:WLFJJ3Qr}}$
 <details>
     <summary> comfort characters:</summary>
     leona,ruggie,rook,jamil,idia,floyd
+  </div>
   <details>
     <summary> kins:
     </summary>
     leona,ruggie,idia,cater
     <details>
+      </div>
     <summary> fav characters:
     </summary>
     rook,honest fellow,floyd,jade,sebek,jamil,minhaj
