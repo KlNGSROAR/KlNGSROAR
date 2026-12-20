@@ -10,6 +10,7 @@ $\small \color{#76512C}{\text{jp id:WLFJJ3Qr}}$
     <summary> comfort characters:</summary>
     leona,ruggie,rook,jamil,idia,floyd
   </div>
+  
   <details>
     <summary> kins:
     </summary>
