@@ -18,4 +18,5 @@ $\small \color{#76512C}{\text{jp id:WLFJJ3Qr}}$
 Ruggie,vil,epel,leona,cater,kalim,trey
 and chenya, &male nala when he releases 
      <summary>  nominations:
-    </summary>  [@PonyTown-collective])(https://github.com/PonyTown-collective)
+    </summary> 
+    [@PonyTown-collective](https://github.com/PonyTown-collective)
