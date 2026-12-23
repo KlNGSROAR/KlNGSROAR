@@ -22,6 +22,6 @@ $\small \color{#76512C}{\text{jp id:WLFJJ3Qr}}$
     </summary>
     rook,honest fellow,floyd,jade,sebek,jamil,minhaj
 Ruggie,vil,epel,leona,cater,kalim,trey
-and chenya, &male nala when he releases 
+jack, chenya, &male nala when he releases 
 
  
